@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="OnlyTestSuite.xml">
+	<listeners>
+		<listener class-name="listener.ReportListener" />
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+			class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+
+
+
+	<test name="LoginTests">
+		<classes>
+			<class name="tests.regression.LoginTests" />
+		</classes>
+	</test>
+	
+
+	<test name="SupportSectionTests">
+		<classes>
+			<class name="tests.regression.SupportSectionTests" />
+		</classes>
+	</test>
+	
+
+	<test name="MyProfileTests">
+		<classes>
+			<class name="tests.regression.MyProfileTests" />
+		</classes>
+	</test>
+	
+	<test name="TrashSectionTests">
+		<classes>
+			<class name="tests.regression.TrashSectionTests" />
+		</classes>
+	</test>
+
+</suite> 

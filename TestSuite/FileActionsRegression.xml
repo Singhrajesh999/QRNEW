@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automated Regression Suite">
+	<listeners>
+		<listener class-name="listener.ReportListener" />
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+			class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+
+
+	<test name="FileActions Tests">
+		<classes>
+			<class name="tests.regression.FileActionsTests" />
+		</classes>
+	</test>
+
+	<test name="PreviewFile Tests">
+		<classes>
+			<class name="tests.regression.PreviewFileTests" />
+		</classes>
+	</test>
+
+	<test name="ChangeFileStatus Tests">
+		<classes>
+			<class name="tests.regression.ChangeFileStatusTests" />
+		</classes>
+	</test>
+
+	<test name="StarredSection Tests">
+		<classes>
+			<class name="tests.regression.StarredSectionTests" />
+		</classes>
+	</test>
+
+	<!-- <test name="TrashSection Tests">
+		<classes>
+			<class name="tests.regression.TrashSectionTests" />
+		</classes>
+	</test>
+ -->
+ 
+	<test name="RecentSection Tests">
+		<classes>
+			<class name="tests.regression.RecentTabTests" />
+		</classes>
+	</test>
+
+	<!-- <test name="WebProof Tests">
+		<classes>
+			<class name="tests.regression.WebProofTests" />
+		</classes>
+	</test> -->
+
+	 <test name="Forgot Password Tests">
+		<classes>
+			<class name="tests.regression.ForgotPasswordTests" />
+		</classes>
+	</test>
+
+</suite>
+	

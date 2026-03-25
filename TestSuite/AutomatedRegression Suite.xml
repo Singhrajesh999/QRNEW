@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automated Regression Suite">
+	<listeners>
+		<listener class-name="listener.ReportListener" />
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+			class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+
+<!-- 
+	<test name="login Tests">
+		<classes>
+			<class name="tests.regression.LoginTests" />
+		</classes>
+	</test> -->
+
+	<test name="Folder Tests">
+		<classes>
+			<class name="tests.regression.FolderActionsTests">
+				<methods>
+					<exclude name="UnSharefolder"></exclude>
+					<exclude name="changeFolderSharePermission"></exclude>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<!-- <test name="WorkSpace Tests">
+		<classes>
+			<class name="tests.regression.WorkSpaceTests">
+				<methods>
+					<exclude name="UnShareWorkSpace"></exclude>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="CreateTemplate Tests">
+		<classes>
+			<class name="tests.regression.TemplateTests">
+				<methods>
+					<exclude name="EditAndDeleteTemplate"></exclude>
+					<exclude name="CreateAlreadyCreatedTemplate"></exclude>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="EmailSettings Tests">
+		<classes>
+			<class name="tests.regression.EmailSettingsTests">
+			</class>
+		</classes>
+	</test>
+ -->
+
+	 <!-- <test name="SignIn With Google Tests">
+		<classes>
+			<class name="tests.regression.SignInWithGoogleTests" />
+		</classes>
+	</test> --> 
+
+	<!-- <test name="Team Tests">
+		<classes>
+			<class name="tests.regression.TeamTests">
+				<methods>
+					<exclude name="AddAlreadyAddedTeamMember"></exclude>
+					<exclude name="addAlreadyAddedMailGroup"></exclude>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Status Tests">
+		<classes>
+			<class name="tests.regression.StatusTests" />
+		</classes>
+	</test>
+ -->
+	<test name="FileActions Tests">
+		<classes>
+			<class name="tests.regression.FileActionsTests">
+				<methods>
+					<exclude name="addMultipleFilesToStarredSection"></exclude>
+					<exclude name="downloadMultipleFiles"></exclude>
+					<exclude name="moveMultipleFilesIntoFolder"></exclude>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="PreviewFile Tests">
+		<classes>
+			<class name="tests.regression.PreviewFileTests" />
+		</classes>
+	</test>
+
+<!-- 	<test name="ChangeFileStatus Tests">
+		<classes>
+			<class name="tests.regression.ChangeFileStatusTests">
+				<methods>
+					<exclude name="ChangedFileStatusToPending"></exclude>
+					<exclude name="ChangedFileStatusToRejected"></exclude>
+					<exclude name="changeStatusOfMultipleFiles"></exclude>
+				</methods>
+				</class>
+		</classes>
+	</test>
+ -->
+	<!-- <test name="StarredSection Tests">
+		<classes>
+			<class name="tests.regression.StarredSectionTests" />
+		</classes>
+	</test>
+
+	<test name="RecentSection Tests">
+		<classes>
+			<class name="tests.regression.RecentTabTests" />
+		</classes>
+	</test>
+	
+	<test name="Session Tests">
+		<classes>
+			<class name="tests.regression.SessionFunctionalityTests" />
+		</classes>
+	</test> -->
+
+
+	<!-- <test name="WebProof Tests"> <classes> <class name="tests.regression.WebProofTests" 
+		/> </classes> </test> -->
+<!-- 
+	<test name="Forgot Password Tests">
+		<classes>
+			<class name="tests.regression.ForgotPasswordTests" />
+		</classes>
+	</test>
+ -->
+
+</suite>
+	

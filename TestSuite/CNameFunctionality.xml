@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Automated Regression Suite">
+	<listeners>
+		<listener class-name="listener.ReportListener" />
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+			class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+	
+	<parameter name="customUrl" value="https://beta.clavistechnologies.com"/>
+
+	<test name="Custom Url Tests">
+		<classes>
+			<class name="tests.regression.CustomUrlTests" />
+		</classes>
+	</test>
+
+</suite>
+	
